@@ -1,0 +1,1 @@
+Needs To generate barcodes and send to publisher to print stickers
